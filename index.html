@@ -1,15 +1,204 @@
-<html>
-  <head>
-  <title>我的頁面</title>
-    <body style="width: 65%; margin: auto; background-color: rgb(234, 236, 238, 0.2);">
-    <br/><br/>
-  </head>
-  <body>
-    <h2>1133314葉冠琪</h2>
-    <p>E-mail:s1133314@mail.yzu.edu.tw</p>
-    <p>E-mail:ya.ykc950429@gmail.com</p>
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YZU CSE | Programming Study Notes</title>
+    <style>
+        /* --- 全局設定 --- */
+        :root {
+            --primary-color: #2c3e50;    /* 深藍灰 - 主標題 */
+            --accent-color: #3498db;     /* 亮藍色 - 連結與強調 */
+            --bg-color: #f8f9fa;         /* 淺灰底色 - 背景 */
+            --card-bg: #ffffff;          /* 白底 - 卡片 */
+            --text-color: #555555;       /* 深灰 - 內文 */
+            --shadow: 0 4px 6px rgba(0,0,0,0.05); /* 輕微陰影 */
+        }
 
-    <p>網址： <a href="https://yachi-byte.github.io/">https://yachi-byte.github.io/</a></p>
-  
-  </body>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* --- 版面容器 --- */
+        .container {
+            max-width: 800px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* --- 個人簡介區 (Header) --- */
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #7f8c8d;
+            margin-bottom: 20px;
+            font-weight: 500;
+        }
+
+        .contact-btn {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--accent-color);
+            border: 1px solid var(--accent-color);
+            padding: 8px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            font-size: 0.9rem;
+        }
+
+        .contact-btn:hover {
+            background-color: var(--accent-color);
+            color: white;
+        }
+
+        /* --- 索引區 (Repository Index) --- */
+        .section-title {
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+        }
+
+        /* --- 卡片樣式 --- */
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            border: 1px solid #eee;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 1.3rem;
+        }
+
+        .card h3 span {
+            font-size: 0.9rem;
+            color: #999;
+            font-weight: normal;
+            margin-left: 10px;
+        }
+
+        .card p {
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .tags {
+            margin-bottom: 20px;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: #eef2f5;
+            color: #666;
+            padding: 4px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        /* --- 按鈕樣式 --- */
+        .repo-link {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: background 0.3s;
+        }
+
+        .repo-link:hover {
+            background-color: var(--accent-color);
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            padding-bottom: 40px;
+            font-size: 0.85rem;
+            color: #aaa;
+        }
+
+        /* --- 手機版調整 --- */
+        @media (max-width: 600px) {
+            .container { margin-top: 30px; }
+            h1 { font-size: 2rem; }
+            .card { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <header>
+            <h1>1133314 葉冠琪</h1>
+            <div class="subtitle">YZU CSE (Yuan Ze University)</div>
+            
+            <a href="s1133314@mail.yzu.edu.tw" class="contact-btn">
+                ✉️ Contact Me via Email
+            </a>
+        </header>
+
+        <main>
+            <h2 class="section-title">檔案結構索引 (Repository Index)</h2>
+
+            <div class="card">
+                <h3>1. 學習筆記 <span>Study Notes</span></h3>
+                <p>這裡存放我整理的觀念筆記與程式碼實作。</p>
+                
+                <div class="tags">
+                    <span class="tag">課堂筆記</span>
+                    <span class="tag">mycodeschool</span>
+                    <span class="tag">Linked List</span>
+                    <span class="tag">Stack & Queue</span>
+                    <span class="tag">BST</span>
+                    <span class="tag">Graph</span>
+                    <span class="tag">Hashing</span>
+                </div>
+
+                <a href="#" class="repo-link" target="_blank">👉 前往 STUDYNOTE</a>
+            </div>
+
+        </main>
+
+        <footer>
+            &copy; 2026 葉冠琪. Hosted on GitHub Pages.
+        </footer>
+
+    </div>
+
+</body>
 </html>
